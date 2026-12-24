@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#101923" />
+    <meta name="description" content="A little Christmas surprise for Yim." />
+    <title>Merry Christmas, Yim ♡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italianno&family=Kanit:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="scene-wrap" aria-label="ฉากห้องนั่งเล่นคริสต์มาส 3 มิติ">
+      <canvas id="christmas-scene"></canvas>
+      <div class="scene-vignette"></div>
+      <div class="scene-top">
+        <span class="eyebrow">A LITTLE CHRISTMAS SURPRISE</span>
+        <span class="scene-date">DECEMBER 25 · 2026</span>
+      </div>
+      <div class="scene-copy">
+        <p class="script">Merry Christmas</p>
+        <h1>For Yim <span>♡</span></h1>
+        <p class="scene-subtitle">A little world, made just for you.</p>
+      </div>
+      <button id="gift-hint" class="gift-hint" type="button">
+        ✦ ลองกดดูสิ ✦
+      </button>
+      <div class="scene-bottom">MADE WITH LOVE · CHRISTMAS EDITION</div>
+    </div>
+
+    <main>
+      <section
+        id="letter-section"
+        class="letter-section hidden"
+        aria-labelledby="letter-title"
+      >
+        <div class="letter-glow"></div>
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-paper">
+            <div class="wax-seal">Y<span>♡</span></div>
+            <p class="letter-kicker">A LETTER FOR YOU</p>
+            <h2 id="letter-title">ยิ้ม ♡</h2>
+            <div class="letter-body">
+              <p>Merry Christmas นะยิ้ม 🎄❤️</p>
+              <p>
+                คริสต์มาสปีนี้ เค้าอยากมีอะไรเล็ก ๆ น้อย ๆ มาให้บี๋
+                ถึงจะไม่ใช่ของขวัญชิ้นใหญ่หรืออะไรที่พิเศษมากมาย
+                แต่เค้าตั้งใจทำมันขึ้นมาเพื่อบี๋จริง ๆ นะ
+              </p>
+              <p>
+                เค้าอยากขอบคุณบี๋ที่เข้ามาเป็นส่วนหนึ่งในชีวิต
+                ขอบคุณทุกช่วงเวลาที่เราได้ใช้ด้วยกัน วันธรรมดา ๆ ที่มีบี๋อยู่
+                เค้ามีความสุขมากเลยนะ
+              </p>
+              <p>
+                เค้าอาจจะทำให้เธอเสียใจในบางครั้ง หรือทำให้บี๋ไม่สบายใจอยู่บ้าง
+                แต่เค้าอยากให้บี๋รู้ไว้ว่าบี๋เป็นคนสำคัญมาก ๆ สำหรับเค้านะ
+                เค้าขอโทษในหลายๆ เรื่องที่ผ่านมา
+                และเค้าจะพยายามทำให้ดีขึ้นเรื่อย ๆ นะ
+              </p>
+              <p>
+                คริสต์มาสนี้ เค้าขอให้บี๋มีแต่ความสุข ยิ้มเยอะ ๆ
+                ได้เจอแต่เรื่องดี ๆ และไม่ว่าจะต้องเจอกับอะไร
+                เค้าก็หวังว่าเราจะยังคอยเป็นกำลังใจให้กันและสร้างความทรงจำดี ๆ
+                ไปด้วยกันอีกนาน ๆ เลย
+              </p>
+              <p class="letter-emphasis">
+                ขอบคุณที่เป็นของขวัญที่แสนพิเศษในชีวิตเค้านะ ♡
+              </p>
+            </div>
+            <button id="memories-button" class="gold-button" type="button">
+              OPEN OUR MEMORIES <span>→</span>
+            </button>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+        </div>
+        <p class="letter-caption">A little note, from my heart to yours.</p>
+      </section>
+
+      <section
+        id="memories-section"
+        class="memories-section hidden"
+        aria-labelledby="memories-title"
+      >
+        <div class="memories-heading">
+          <p class="section-kicker">TEN LITTLE PIECES OF US</p>
+          <h2 id="memories-title">Our <em>Memories</em></h2>
+          <p>ทุกภาพมีเรื่องราว และทุกเรื่องราวมีความหมาย ♡</p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+        <div class="timeline-end">
+          <span class="tiny-star">✦</span>
+          <p class="script">To be continued...</p>
+          <p>เรื่องราวของเรายังเขียนต่อไปได้อีก</p>
+          <button id="final-button" class="gold-button" type="button">
+            ONE LAST SURPRISE <span>→</span>
+          </button>
+        </div>
+      </section>
+
+      <section
+        id="final-section"
+        class="final-section hidden"
+        aria-label="Christmas wish"
+      >
+        <div class="stars" id="stars"></div>
+        <div class="final-snow" id="final-snow"></div>
+        <p class="final-kicker">MY FAVORITE CHRISTMAS WISH</p>
+        <div class="countdown" id="countdown">5</div>
+        <div class="final-message hidden" id="final-message">
+          <div class="heart-pulse">♡</div>
+          <p class="script">I Love You, Yim</p>
+          <h2>♡</h2>
+          <p class="final-sub">You're my favorite part of every Christmas.</p>
+          <p class="final-merry">MERRY CHRISTMAS</p>
+        </div>
+      </section>
+    </main>
+    <div class="music-player hidden" id="music-player">
+      <div class="music-disc">♫</div>
+      <div class="music-meta">
+        <strong>เอเวอร์รี่ติง จิงเกอเบล</strong>
+        <span>BALLCHON &amp; Earth Yamamoto</span>
+      </div>
+      <button id="music-toggle" type="button" aria-label="เล่นเพลง">▶</button>
+      <audio id="bg-music" src="assets/music/jingle-bell.mp3" loop preload="auto"></audio>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
